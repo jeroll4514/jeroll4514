@@ -7,6 +7,7 @@ Ph.D. candidate in condensed matter theory at UT Austin, specializing in computa
 - Experience with parallel numerical algorithms (OpenMP/MPI), large parameter sweeps, and reproducible HPC workflows.
 
 ### Public Repositories
+- **gel-tsml**: uses machine-learning with time-series data to predict when and how soft-matter gels will fail (Machine Learning Final Project)
 - **dft2tb**: turns standard DFT outputs into the associated tight-binding parameters (Honors Undergraduate Thesis).
-- **RMT_Tokamak**: Numerical methods project demonstrating plasma simulation and plotting (Computational Physics Final Project).
+- **RMT_Tokamak**: numerical methods project demonstrating plasma simulation and plotting (Computational Physics Final Project).
 - **typed_notes**: LaTeX-based research notes on quantum materials, topology, and electronic structure.
